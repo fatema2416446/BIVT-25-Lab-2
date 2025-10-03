@@ -1,0 +1,14 @@
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\bin\Debug\net10.0\BIVT-25-Lab-2.exe
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\bin\Debug\net10.0\BIVT-25-Lab-2.deps.json
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\bin\Debug\net10.0\BIVT-25-Lab-2.runtimeconfig.json
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\bin\Debug\net10.0\BIVT-25-Lab-2.dll
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\bin\Debug\net10.0\BIVT-25-Lab-2.pdb
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\BIVT-25-Lab-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\BIVT-25-Lab-2.AssemblyInfoInputs.cache
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\BIVT-25-Lab-2.AssemblyInfo.cs
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\BIVT-25-Lab-2.csproj.CoreCompileInputs.cache
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\BIVT-25-Lab-2.dll
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\refint\BIVT-25-Lab-2.dll
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\BIVT-25-Lab-2.pdb
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\BIVT-25-Lab-2.genruntimeconfig.cache
+C:\Users\PMLS\Desktop\ft\assigment\final one\BIVT-25-Lab-2\BIVT-25-Lab-2\BIVT-25-Lab-2\obj\Debug\net10.0\ref\BIVT-25-Lab-2.dll

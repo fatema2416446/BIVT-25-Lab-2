@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E42D38C-5011-4FA7-8C36-DC535545C153}|Lab-2-test\\Lab-2-test.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\lab-2-test\\whitetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E42D38C-5011-4FA7-8C36-DC535545C153}|Lab-2-test\\Lab-2-test.csproj|solutionrelative:lab-2-test\\whitetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\bivt-25-lab-2\\white.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|solutionrelative:bivt-25-lab-2\\white.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E42D38C-5011-4FA7-8C36-DC535545C153}|Lab-2-test\\Lab-2-test.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\lab-2-test\\purpletest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E42D38C-5011-4FA7-8C36-DC535545C153}|Lab-2-test\\Lab-2-test.csproj|solutionrelative:lab-2-test\\purpletest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\bivt-25-lab-2\\purple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|solutionrelative:bivt-25-lab-2\\purple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E42D38C-5011-4FA7-8C36-DC535545C153}|Lab-2-test\\Lab-2-test.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\lab-2-test\\greentest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E42D38C-5011-4FA7-8C36-DC535545C153}|Lab-2-test\\Lab-2-test.csproj|solutionrelative:lab-2-test\\greentest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\bivt-25-lab-2\\green.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|solutionrelative:bivt-25-lab-2\\green.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E42D38C-5011-4FA7-8C36-DC535545C153}|Lab-2-test\\Lab-2-test.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\lab-2-test\\bluetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E42D38C-5011-4FA7-8C36-DC535545C153}|Lab-2-test\\Lab-2-test.csproj|solutionrelative:lab-2-test\\bluetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\bivt-25-lab-2\\blue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|solutionrelative:bivt-25-lab-2\\blue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|c:\\users\\pmls\\desktop\\ft\\assigment\\final one\\bivt-25-lab-2\\bivt-25-lab-2\\bivt-25-lab-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E1E2D7-2A3A-CA85-765F-C50B5EA240CE}|BIVT-25-Lab-2\\BIVT-25-Lab-2.csproj|solutionrelative:bivt-25-lab-2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WhiteTest.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Lab-2-test\\WhiteTest.cs",
+              "RelativeDocumentMoniker": "Lab-2-test\\WhiteTest.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Lab-2-test\\WhiteTest.cs",
+              "RelativeToolTip": "Lab-2-test\\WhiteTest.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:45:28.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PurpleTest.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Lab-2-test\\PurpleTest.cs",
+              "RelativeDocumentMoniker": "Lab-2-test\\PurpleTest.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Lab-2-test\\PurpleTest.cs",
+              "RelativeToolTip": "Lab-2-test\\PurpleTest.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAuwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:45:23.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GreenTest.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Lab-2-test\\GreenTest.cs",
+              "RelativeDocumentMoniker": "Lab-2-test\\GreenTest.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Lab-2-test\\GreenTest.cs",
+              "RelativeToolTip": "Lab-2-test\\GreenTest.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAUwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:45:16.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlueTest.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Lab-2-test\\BlueTest.cs",
+              "RelativeDocumentMoniker": "Lab-2-test\\BlueTest.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Lab-2-test\\BlueTest.cs",
+              "RelativeToolTip": "Lab-2-test\\BlueTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:45:11.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Purple.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Purple.cs",
+              "RelativeDocumentMoniker": "BIVT-25-Lab-2\\Purple.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Purple.cs",
+              "RelativeToolTip": "BIVT-25-Lab-2\\Purple.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAIwJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:42:13.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "White.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\White.cs",
+              "RelativeDocumentMoniker": "BIVT-25-Lab-2\\White.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\White.cs",
+              "RelativeToolTip": "BIVT-25-Lab-2\\White.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAUwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:41:21.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Green.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Green.cs",
+              "RelativeDocumentMoniker": "BIVT-25-Lab-2\\Green.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Green.cs",
+              "RelativeToolTip": "BIVT-25-Lab-2\\Green.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAIwJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:41:15.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Blue.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Blue.cs",
+              "RelativeDocumentMoniker": "BIVT-25-Lab-2\\Blue.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Blue.cs",
+              "RelativeToolTip": "BIVT-25-Lab-2\\Blue.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAIwL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:40:56.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Program.cs",
+              "RelativeDocumentMoniker": "BIVT-25-Lab-2\\Program.cs",
+              "ToolTip": "C:\\Users\\PMLS\\Desktop\\ft\\assigment\\final one\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\BIVT-25-Lab-2\\Program.cs",
+              "RelativeToolTip": "BIVT-25-Lab-2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T19:32:28.312Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
